@@ -1,0 +1,14 @@
+C:\Users\megur\YandexDisk-megurko\Обучение\Магистратура МИСИС\3 ссем\программирование\HW_1\CycleTasks\bin\Debug\net9.0\CycleTasks.exe
+C:\Users\megur\YandexDisk-megurko\Обучение\Магистратура МИСИС\3 ссем\программирование\HW_1\CycleTasks\bin\Debug\net9.0\CycleTasks.deps.json
+C:\Users\megur\YandexDisk-megurko\Обучение\Магистратура МИСИС\3 ссем\программирование\HW_1\CycleTasks\bin\Debug\net9.0\CycleTasks.runtimeconfig.json
+C:\Users\megur\YandexDisk-megurko\Обучение\Магистратура МИСИС\3 ссем\программирование\HW_1\CycleTasks\bin\Debug\net9.0\CycleTasks.dll
+C:\Users\megur\YandexDisk-megurko\Обучение\Магистратура МИСИС\3 ссем\программирование\HW_1\CycleTasks\bin\Debug\net9.0\CycleTasks.pdb
+C:\Users\megur\YandexDisk-megurko\Обучение\Магистратура МИСИС\3 ссем\программирование\HW_1\CycleTasks\obj\Debug\net9.0\CycleTasks.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\megur\YandexDisk-megurko\Обучение\Магистратура МИСИС\3 ссем\программирование\HW_1\CycleTasks\obj\Debug\net9.0\CycleTasks.AssemblyInfoInputs.cache
+C:\Users\megur\YandexDisk-megurko\Обучение\Магистратура МИСИС\3 ссем\программирование\HW_1\CycleTasks\obj\Debug\net9.0\CycleTasks.AssemblyInfo.cs
+C:\Users\megur\YandexDisk-megurko\Обучение\Магистратура МИСИС\3 ссем\программирование\HW_1\CycleTasks\obj\Debug\net9.0\CycleTasks.csproj.CoreCompileInputs.cache
+C:\Users\megur\YandexDisk-megurko\Обучение\Магистратура МИСИС\3 ссем\программирование\HW_1\CycleTasks\obj\Debug\net9.0\CycleTasks.dll
+C:\Users\megur\YandexDisk-megurko\Обучение\Магистратура МИСИС\3 ссем\программирование\HW_1\CycleTasks\obj\Debug\net9.0\refint\CycleTasks.dll
+C:\Users\megur\YandexDisk-megurko\Обучение\Магистратура МИСИС\3 ссем\программирование\HW_1\CycleTasks\obj\Debug\net9.0\CycleTasks.pdb
+C:\Users\megur\YandexDisk-megurko\Обучение\Магистратура МИСИС\3 ссем\программирование\HW_1\CycleTasks\obj\Debug\net9.0\CycleTasks.genruntimeconfig.cache
+C:\Users\megur\YandexDisk-megurko\Обучение\Магистратура МИСИС\3 ссем\программирование\HW_1\CycleTasks\obj\Debug\net9.0\ref\CycleTasks.dll
